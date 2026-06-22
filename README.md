@@ -1,4 +1,8 @@
-# GPT Image 2 vs Nano Banana 2 案例合集
+# Awesome GPT Image 2 vs Nano Banana 2 Prompt Gallery - AI图像生成对比提示词合集
+
+![Awesome AI Image Prompts](https://img.shields.io/badge/Awesome-AI%20Image%20Prompts-C46A32?style=flat-square)
+![GPT Image 2 vs Nano Banana 2](https://img.shields.io/badge/GPT%20Image%202-vs%20Nano%20Banana%202-D97706?style=flat-square)
+![Prompt Gallery](https://img.shields.io/badge/Prompt-Gallery-A16207?style=flat-square)
 
 > 一个面向 AIGC 创作者的图片生成对比案例库：展示 GPT Image 2 与 Nano Banana 2 在 UI 截图、社交媒体、商业海报、游戏画面、知识卡片等场景中的生成效果，并保留可复制的原始提示词。
 
@@ -25,10 +29,12 @@ WaytoAGI 认证讲师 & 视频学社主理人 & AI工具测评专家
 
 ## 项目说明
 
-- 对比对象：GPT Image 2 与 Nano Banana 2
-- 内容规模：200 张案例图片，覆盖多种常见生成任务
-- 阅读方式：每个案例包含模型输出图与对应提示词，适合直接复制、改写和复测
-- 适合人群：AI 绘图玩家、提示词工程学习者、AIGC 教学与测评内容创作者
+| 内容 | 说明 |
+|-|-|
+| 对比对象 | **GPT Image 2** 与 **Nano Banana 2** |
+| 内容规模 | **200 张案例图片**，覆盖 UI 截图、社交媒体、商业海报、游戏画面、知识卡片等常见生成任务 |
+| 使用方式 | 每个案例保留模型输出图与对应提示词，适合直接复制、改写和复测 |
+| 适合人群 | AI 绘图玩家、提示词工程学习者、AIGC 教学与测评内容创作者 |
 
 ## 案例合集
 
